@@ -1,4 +1,4 @@
-# LLM API Integration — AI-1 Internship
+# LLM API Integration 
 
 A beginner-friendly chatbot backend built with Python, FastAPI, and Google's Gemini API. The application supports multi-turn conversations, persistent conversation history using SQLite, and hybrid context management using a running summary and recent messages.
 
