@@ -229,6 +229,3 @@ The local `.env` file and `conversations.db` file are intentionally not committe
 - Summaries can omit details, so the original transcript is retained for future retrieval and improved context strategies.
 - API failures are returned as controlled error responses, but a response-generation failure can still occur because of network problems, rate limits, invalid configuration, or provider availability.
 
-## Internship Task
-
-**AI-1: LLM API Integration** — a chatbot backed by a real LLM API, supporting multi-turn conversation history, context-window management, a defined system prompt, basic error handling, and secure API key configuration.
